@@ -1,1 +1,3 @@
->ReadME: Gabrie H
+ReadME: Gabrie H
+
+Creador de mensajes.
